@@ -15,8 +15,8 @@
   body {
     font-family: "Baloo Bhaijaan 2", system-ui, sans-serif;
     background:
-      radial-gradient(120% 70% at 50% 108%, #b83a72 0%, transparent 55%),
-      linear-gradient(180deg, #2b0a1e 0%, #4a1030 48%, #7a1f4d 82%, #93265c 100%);
+      radial-gradient(120% 70% at 50% 108%, #3b2a6e 0%, transparent 55%),
+      linear-gradient(180deg, #05071d 0%, #0a1030 48%, #1a1c4a 82%, #241b52 100%);
     color: #fff5f9;
     overflow: hidden;
     padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
@@ -31,7 +31,7 @@
   .moon {
     position: fixed; top: 34px; left: 30px; width: 44px; height: 44px; z-index: 1;
     border-radius: 50%;
-    box-shadow: 13px 5px 0 0 #ffd6e7;
+    box-shadow: 13px 5px 0 0 #ffe9b0;
     transform: rotate(-24deg);
     opacity: .9;
   }
@@ -42,7 +42,7 @@
   #skyline { position: fixed; left: 0; right: 0; bottom: 40px; width: 100%; height: 150px; z-index: 1; opacity: .85; }
   .rooftop {
     position: fixed; left: 0; right: 0; bottom: 0; height: 44px; z-index: 2;
-    background: linear-gradient(180deg, #3d0f2a, #22081a);
+    background: linear-gradient(180deg, #131036, #08061f);
     border-top: 2px solid rgba(255, 209, 102, .14);
   }
   .cats {
@@ -65,11 +65,11 @@
     text-align: center;
   }
   .caption {
-    font-size: clamp(17px, 4.6vw, 23px); font-weight: 500; color: #ffd6e7;
+    font-size: clamp(17px, 4.6vw, 23px); font-weight: 500; color: #ffe9b0;
     transition: opacity .4s ease;
   }
   .caption.gone { opacity: 0; }
-  .caption b { color: #ff8fb8; font-weight: 800; }
+  .caption b { color: #ffd166; font-weight: 800; }
 
   .year {
     direction: ltr; display: flex; align-items: baseline; justify-content: center;
@@ -80,7 +80,7 @@
   body.finale .year { font-size: clamp(40px, 11vw, 72px); }
   .d {
     display: inline-block; width: .62em; text-align: center;
-    color: #fff0f6;
+    color: #fff3d6;
     text-shadow: 0 4px 0 rgba(90, 55, 0, .25);
   }
   /* digits stay aligned and still — except the brief 67 dance once 6 and 7 stand together */
@@ -96,7 +96,7 @@
     50% { transform: translateY(0); }
   }
   .seven {
-    color: #ffb3d1; width: 0; opacity: 0; visibility: hidden;
+    color: #4be1c3; width: 0; opacity: 0; visibility: hidden;
     transform: translateX(.45em);
     text-shadow: 0 4px 0 rgba(0, 90, 70, .3);
   }
@@ -114,7 +114,7 @@
     transform: translateX(-.3em);
     transition: width .6s ease .05s, opacity .45s ease, transform .55s ease;
   }
-  .year.final .seven { color: #ff8fb8; transition: color .7s ease; }
+  .year.final .seven { color: #ffd166; transition: color .7s ease; }
 
   /* ---------- press invitation: bare text, hand-drawn gold line, one small star ---------- */
   .press-wrap {
@@ -125,7 +125,7 @@
   .press {
     cursor: pointer;
     font-family: inherit; font-size: clamp(27px, 7.2vw, 34px); font-weight: 800;
-    line-height: 1.25; color: #fff0f6;
+    line-height: 1.25; color: #fff3d6;
     background: none; border: none; box-shadow: none;
     /* wide invisible touch area for the phone */
     padding: 24px 64px 30px; min-height: 88px; min-width: min(78vw, 340px);
@@ -138,15 +138,15 @@
     width: calc(100% + 12px); height: 11px; overflow: visible;
   }
   .press-line path {
-    fill: none; stroke: #ff8fb8; stroke-width: 3.2; stroke-linecap: round;
+    fill: none; stroke: #ffd166; stroke-width: 3.2; stroke-linecap: round;
   }
   .press-star {
     position: absolute; top: -7px; inset-inline-end: -24px;
     width: 15px; height: 15px;
   }
-  .press:active { color: #ff8fb8; }
+  .press:active { color: #ffd166; }
   .press:focus-visible { outline: 2px dashed rgba(255, 209, 102, .8); outline-offset: 2px; border-radius: 12px; }
-  .press-hint { margin-top: 2px; font-size: 14.5px; color: #f2a9c6; }
+  .press-hint { margin-top: 2px; font-size: 14.5px; color: #9aa3e8; }
 
   /* ---------- finale: video + Us ---------- */
   /* kept at full size but invisible before the finale, so the clip can load
@@ -166,7 +166,7 @@
 
   .greeting {
     display: flex; align-items: center; justify-content: center; gap: 10px;
-    font-size: clamp(22px, 6vw, 32px); font-weight: 800; color: #fff0f6;
+    font-size: clamp(22px, 6vw, 32px); font-weight: 800; color: #fff3d6;
     line-height: 1.3; margin-bottom: 4px;
   }
   .greeting img {
@@ -177,12 +177,12 @@
   .video-frame {
     position: relative; width: min(92vw, 540px, 76dvh); aspect-ratio: 1916 / 1080;
     border-radius: 22px; padding: 7px;
-    background: linear-gradient(160deg, #ff8fb8, #ff5c9e 55%, #ffb3d1);
+    background: linear-gradient(160deg, #ffd166, #ff5c9e 55%, #4be1c3);
     box-shadow: 0 20px 48px rgba(0,0,0,.55);
   }
   .video-inner {
     position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden;
-    background: #38102a;
+    background: #140f38;
   }
   .video-inner video {
     position: absolute; inset: 0; width: 100%; height: 100%;
@@ -192,7 +192,7 @@
     position: absolute; bottom: 12px; inset-inline-start: 12px; z-index: 2;
     display: none; align-items: center; gap: 7px;
     font-family: inherit; font-size: 14px; font-weight: 800; cursor: pointer;
-    color: #2a1a05; background: #ff8fb8;
+    color: #2a1a05; background: #ffd166;
     border: none; border-radius: 999px;
     padding: 8px 16px; min-height: 40px;
     touch-action: manipulation;
@@ -222,7 +222,7 @@
     .star.tw { animation: none !important; }
     .six.dance, .seven.dance { animation: none !important; }
   }
-.caption,.press,.press-hint,.greeting,.us,.sound-btn{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;color:#ffffff!important;text-shadow:0 2px 10px rgba(0,0,0,.65)!important;opacity:1!important}.caption b{color:#ffd6e7!important}.sound-btn{background:#ff5c9e!important}</style>
+.caption,.press,.press-hint,.greeting,.us,.sound-btn{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;color:#ffffff!important;text-shadow:0 2px 10px rgba(0,0,0,.65)!important;opacity:1!important}.caption b{color:#ffe9b0!important}.sound-btn{background:#ff5c9e!important}</style>
 </head>
 <body>
 
@@ -246,7 +246,7 @@
   </div>
 
   <div class="press-wrap" id="pressWrap">
-    <button class="press" id="pressBtn" type="button"><span class="press-label">اضغط هنا<svg class="press-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14.6 9.4 L23 12 L14.6 14.6 L12 23 L9.4 14.6 L1 12 L9.4 9.4 Z" fill="#ff8fb8"/></svg><svg class="press-line" viewBox="0 0 180 12" preserveAspectRatio="none" aria-hidden="true"><path d="M4 8.5 C 48 2.5, 118 2, 176 6.5" /></svg></span></button>
+    <button class="press" id="pressBtn" type="button"><span class="press-label">اضغط هنا<svg class="press-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14.6 9.4 L23 12 L14.6 14.6 L12 23 L9.4 14.6 L1 12 L9.4 9.4 Z" fill="#ffd166"/></svg><svg class="press-line" viewBox="0 0 180 12" preserveAspectRatio="none" aria-hidden="true"><path d="M4 8.5 C 48 2.5, 118 2, 176 6.5" /></svg></span></button>
     <p class="press-hint">ضغطة وحدة منك وتتغير السنة</p>
   </div>
 
@@ -311,7 +311,7 @@
     var b = document.createElementNS(NS, "rect");
     b.setAttribute("x", x); b.setAttribute("y", 150 - h);
     b.setAttribute("width", w); b.setAttribute("height", h);
-    b.setAttribute("fill", "#33102a");
+    b.setAttribute("fill", "#0d0a2e");
     skyline.appendChild(b);
     for (var wy = 150 - h + 12; wy < 138; wy += 17) {
       for (var wx = x + 8; wx < x + w - 10; wx += 16) {
@@ -319,7 +319,7 @@
           var win = document.createElementNS(NS, "rect");
           win.setAttribute("x", wx); win.setAttribute("y", wy);
           win.setAttribute("width", 5); win.setAttribute("height", 7);
-          win.setAttribute("fill", Math.random() < 0.8 ? "#ff8fb8" : "#ffd6e7");
+          win.setAttribute("fill", Math.random() < 0.8 ? "#ffd166" : "#ffe9b0");
           win.setAttribute("opacity", (0.35 + Math.random() * 0.6).toFixed(2));
           skyline.appendChild(win);
         }
@@ -361,8 +361,8 @@
     });
     return svg;
   }
-  document.getElementById("catA").appendChild(makeCat(4.6, "#5c1a3d", "#ff8fb8"));
-  document.getElementById("catB").appendChild(makeCat(3.8, "#7a2450", "#ffb3d1"));
+  document.getElementById("catA").appendChild(makeCat(4.6, "#221a5c", "#ffd166"));
+  document.getElementById("catB").appendChild(makeCat(3.8, "#2d2370", "#4be1c3"));
 
   /* ---------- fireworks (capped, light) ---------- */
   var canvas = document.getElementById("fireworks");
